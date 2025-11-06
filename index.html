@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shiba Inus — Compact Sunshine</title>
+  <meta name="description" content="A minimal, pastel-cute site celebrating Shiba Inus: facts, care, and vibes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Shiba Inus home">
+      <span class="brand-badge" aria-hidden="true">🦊</span>
+      <span class="brand-text">shiba<span class="heart">♡</span></span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="line"></span><span class="line"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#facts">Facts</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#care">Care</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Shiba Inu hero">
+      <div class="hero-card">
+        <h1>Shiba Inus</h1>
+        <p class="lead">Compact sunshine with fox vibes. Independent, witty, and endlessly photogenic.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#facts">Meet the breed</a>
+          <a class="btn ghost" href="#gallery" aria-label="Jump to gallery">See the cute</a>
+        </div>
+      </div>
+      <div class="hero-pill">
+        <span aria-hidden="true">✨</span>
+        low-shed* • cat-level sass • loyal
+      </div>
+      <p class="tiny-note">*seasonal blowouts are real 🤧</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container">
+      <h2 class="section-title">What makes a Shiba… a Shiba?</h2>
+      <p class="section-subtitle">
+        Originating in Japan, Shibas are a spitz breed known for their plush coat, curled tail, and bold personality.
+        They’re smart, observant, and hilariously stubborn—perfect for humans who appreciate a little main-character energy.
+      </p>
+    </section>
+
+    <!-- Facts -->
+    <section id="facts" class="cards container" aria-label="Quick facts">
+      <article class="card">
+        <div class="card-emoji" aria-hidden="true">📍</div>
+        <h3>Origin</h3>
+        <p>Ancient Japanese breed, historically used for hunting in mountainous terrain.</p>
+      </article>
+      <article class="card">
+        <div class="card-emoji" aria-hidden="true">🧠</div>
+        <h3>Personality</h3>
+        <p>Independent, confident, clean like a cat. Socialization and patience are key.</p>
+      </article>
+      <article class="card">
+        <div class="card-emoji" aria-hidden="true">📏</div>
+        <h3>Size</h3>
+        <p>Small–medium (8–11 kg). Big attitude in a tidy, apartment-friendly package.</p>
+      </article>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery container" aria-label="Photo gallery">
+      <h2 class="section-title">Aesthetic gallery</h2>
+      <div class="grid">
+        <!-- royalty-free Unsplash images with alt text -->
+        <figure class="polaroid">
+          <img src="https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-standing-in-profile-outdoors.jpg" alt="Shiba Inu looking back with a curled tail in soft daylight." loading="lazy">
+          <figcaption>iconic tail curl</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <img src="https://pethelpful.com/.image/c_fill,w_1200,h_1200,g_faces:center/MjAyMDExMTA0MDIzNjE5NTA3/shiba-inu-guide.jpg" alt="Close-up portrait of a Shiba Inu with warm red coat." loading="lazy">
+          <figcaption>fox-core</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <img src="https://media.istockphoto.com/id/1394033555/photo/puppy-shiba-inu-in-the-heart-from-the-hands-cute-japanese-shiba-inu-puppy.jpg?s=612x612&w=0&k=20&c=dD6ob1HJOFt-aAIrxOYoxYo_9VmbGbLEhMJtmzaBh2E=" alt="Shiba Inu wearing a scarf outdoors." loading="lazy">
+          <figcaption>main character</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Care -->
+    <section id="care" class="care container" aria-label="Care basics">
+      <h2 class="section-title">Care, but make it simple</h2>
+      <div class="care-grid">
+        <article class="care-item">
+          <h3>Exercise</h3>
+          <p>Daily walks + mental games. A bored Shiba becomes a chaos goblin.</p>
+        </article>
+        <article class="care-item">
+          <h3>Grooming</h3>
+          <p>Brush weekly, more during shedding seasons. Baths? Infrequent but thorough.</p>
+        </article>
+        <article class="care-item">
+          <h3>Training</h3>
+          <p>Positive reinforcement. Keep sessions short, fun, and reward-heavy.</p>
+        </article>
+        <article class="care-item">
+          <h3>Health</h3>
+          <p>Choose ethical breeders or adopt. Ask about hips, eyes, and patellas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq container" aria-label="Frequently asked questions">
+      <h2 class="section-title">FAQ</h2>
+      <div class="accordion">
+        <button class="accordion-item" aria-expanded="false">
+          <span>Are Shibas good for first-time owners?</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="accordion-panel">
+          <p>They can be! They’re clean and relatively low-odor, but independence + stubborn streak means consistent training is a must.</p>
+        </div>
+
+        <button class="accordion-item" aria-expanded="false">
+          <span>Do they get along with other pets?</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="accordion-panel">
+          <p>With proper socialization many do fine, but some prefer their personal bubble. Slow intros are your best friend.</p>
+        </div>
+
+        <button class="accordion-item" aria-expanded="false">
+          <span>How loud is the “Shiba scream”?</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Legendary. Usually reserved for baths, nail trims, or mild inconveniences. It’s dramatic, not dangerous.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with <span aria-hidden="true">💖</span> for Shibas. <span class="dot">·</span> <a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
